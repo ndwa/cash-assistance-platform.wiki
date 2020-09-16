@@ -1,1 +1,0 @@
-The CAP (Cash Assistance Platform) is a software platform built to support the distribution of cash funds.  The system takes an opinionated approach to use voucher codes as means to distribute cash in a scalable and decentralized way.  An applicant who receives a code can proceed to fill out a form that is then approved in a staff portal by the administrator.  

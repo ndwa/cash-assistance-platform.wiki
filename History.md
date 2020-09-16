@@ -1,0 +1,1 @@
+CAP was built to support the distribution of cash funds to those in need during the COVID-19 pandemic.  The Google.org fellowship team collaborated with NDWA to develop a system that would quickly distribute money to domestic workers across the country.
