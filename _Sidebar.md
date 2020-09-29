@@ -1,3 +1,5 @@
 * [Home](/ndwa/cash-assistance-platform/wiki/home)
-* [Overview](overview)
-* [History](history)
+* [FAQ](faq)
+* [Components](components)
+    * [Application Form](Application-Form)
+    * [Staff Portal](Staff-Portal)
