@@ -73,11 +73,11 @@ To set environment variables in the command line, you can use
 
 Example: `eb setenv RDS_DB_NAME=cap RDS_USERNAME=user RDS_PASSWORD=password`
 
-Type 1eb status` to confirm that you are deploying to the right
+Type `eb status` to confirm that you are deploying to the right
 application/environment.   
 4.  Pull the latest code here with git clone
-git@github.com:your_github_username/cash-assistance-platform.git 
+git@github.com:your_github_username/cash-assistance-platform.git  
 5. Run make migrations and migrate to your production database as you created above. (See
-local dev documentation) Run compilemessages and collectstatic 
+local dev documentation) Run compilemessages and collectstatic    
 6.  Once the code is cloned into your directory, you can deploy it into your application with
 `eb deploy` will deploy it to the settings that you configured when setting up the environment. `eb open` will open the app.
