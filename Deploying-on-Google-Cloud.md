@@ -75,8 +75,8 @@ Example: `eb setenv RDS_DB_NAME=cap RDS_USERNAME=user RDS_PASSWORD=password`
 
 Type `eb status` to confirm that you are deploying to the right
 application/environment.   
-4.  Pull the latest code here with git clone
-git@github.com:your_github_username/cash-assistance-platform.git  
+4.  Pull the latest code here with `git clone
+git@github.com:your_github_username/cash-assistance-platform.git`   
 5. Run make migrations and migrate to your production database as you created above. (See
 local dev documentation) Run compilemessages and collectstatic    
 6.  Once the code is cloned into your directory, you can deploy it into your application with
