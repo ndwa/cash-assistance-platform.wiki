@@ -27,12 +27,12 @@ For this setup, we will be using
     example.us-east-2.rds.amazonaws.com. You will have to connect to the
     endpoint in order to create a DB inside of PostgresQL for Django.
 6.  Connect to your database using your endpoint, username and password using a
-    client of your choice. Either download a psql client or use pgadmin. (Make
+    client of your choice. Either download a psql client or use [pgadmin](https://www.pgadmin.org/). (Make
     sure the database is accessible by configuring your security groups to allow
     for remote access)
 7.  Create a database and remember the name of the database that you created.
-    For example, once you are connected, you can enter the command [CREATE
-    DATABASE CAP]
+    For example, once you are connected from within the client, you can enter the command `CREATE
+    DATABASE CAP`
 
 At this point, you should have the following accessible for the next step. \
 Database Endpoint - example.us-east-2.rds.amazonaws.com Database name - cap \
