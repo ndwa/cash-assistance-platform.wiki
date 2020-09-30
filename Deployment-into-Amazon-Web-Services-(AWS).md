@@ -31,12 +31,14 @@ For this setup, we will be using
     sure the database is accessible by configuring your security groups to allow
     for remote access)
 7.  Create a database and remember the name of the database that you created.
-    For example, once you are connected from within the client, you can enter the command `CREATE
+    For example, once you are connected from within the client, to create a database name called CAP, you can enter the psql command `CREATE
     DATABASE CAP`
 
-At this point, you should have the following accessible for the next step. \
-Database Endpoint - example.us-east-2.rds.amazonaws.com Database name - cap \
-Username - <username> Password - <password>
+At this point, you should have the following accessible for the next step:   
+Database Endpoint: example.us-east-2.rds.amazonaws.com      
+Database Name: cap   
+Username: <username>   
+Password: <password>  
 
 ### Compute Setup - Elastic Beanstalk
 
