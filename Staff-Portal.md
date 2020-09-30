@@ -1,6 +1,12 @@
-The staff portal is a secure site for fund administrators to view and edit
+The Staff Portal is a secure site for fund administrators to view and edit
 application data, generate access codes, and process payments. Two-factor
 authentication is enforced to provide an additional level of security.
+
+This page walks through the various actions an administrator can take, including:
+1. [View & Edit Applications](#view--edit-applications)
+2. [Run Fraud Checks & Process Payments](#run-fraud-checks--process-payments)
+3. [Generate Access Codes](#generate-access-codes-voucher-codes)
+4. [Add Users & Manage Permissions](#add-users--manage-permissions)
 
 # View & Edit Applications
 
@@ -53,22 +59,19 @@ rejected after investigating the particular situation.
 # Generate Access Codes (Voucher Codes)
 
 ![image](https://user-images.githubusercontent.com/25941287/94732915-ca6be100-031b-11eb-86b1-5010bd75a4b0.png)
-Access code batches are generated and listed here. Note that “voucher code”
-appears in some places instead of “access code” – these are the same thing.
-“Voucher” was the term used earlier in the project and hasn’t been updated to
-“access” everywhere yet.
 
-A VoucherCodeBatch stores metadata and common attributes for a set of access
-codes, while a VoucherCode stores an individual code string itself along with
-attributes specific to that code.
+Access code batches are generated and listed in the "Generate" and "Codes" tabs,
+respectively. Note that “voucher code” appears in some places instead of 
+“access code” – these are the same thing. “Voucher” was the term used earlier in 
+the project and hasn’t been updated to “access” everywhere yet.
 
-The following fields can be configured in the input form: number of codes: the
-number of codes to generate in this batch (set by default) alphabet: the set of
-characters to generate each code from (set by default) code length: the number
-of characters in each code affiliate / campaign / channel: organizational labels
-for this batch of codes amount: the by default, this is set to a default value
-for convenience and can be modified if needed expiration: the date this batch of
-codes should expire
+The following fields can be configured in the access code generation form: 
+* **number of codes:** the number of codes to generate in this batch (set by default) 
+* **alphabet:** the set of characters to generate each code from (set by default) 
+* **code length:** the number of characters in each code 
+* **affiliate / campaign / channel:** organizational labels for this batch of codes 
+* **amount:** the by default, this is set to a default value for convenience and can be modified if needed 
+* **expiration:** the date this batch of codes should expire
 
 Generated code batches can be accessed in the History table through the CSV
 column, which will download the list of codes in the batch in text format.
