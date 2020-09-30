@@ -35,10 +35,10 @@ For this setup, we will be using
     DATABASE CAP`
 
 At this point, you should have the following accessible for the next step:   
-Database Endpoint: example.us-east-2.rds.amazonaws.com      
-Database Name: cap   
-Username: username  
-Password: password 
+**Database Endpoint:** example.us-east-2.rds.amazonaws.com      
+**Database Name:** cap   
+**Username:** username  
+**Password:** password 
 
 ### Compute Setup - Elastic Beanstalk
 
@@ -81,3 +81,4 @@ git@github.com:your_github_username/cash-assistance-platform.git
 local dev documentation) Run compilemessages and collectstatic    
 6.  Once the code is cloned into your directory, you can deploy it into your application with
 `eb deploy` will deploy it to the settings that you configured when setting up the environment. `eb open` will open the app.
+7.  <TODO> insert instructions on how to setup custom domain and certificates
