@@ -1,1 +1,3 @@
-TODO
+![image](https://user-images.githubusercontent.com/25941287/94732111-acea4780-031a-11eb-9f47-7dfdd80be0f9.png)
+
+CAP supports both **fund applicant** and **administrator** user journeys, represented by the blue sections of the diagram above. This section dives into the core CAP features that make up the platform, including the [application form](application-form), [staff portal](staff-portal), and [text messaging system](text-messaging) that is used to communicate with the applicant without the process.
