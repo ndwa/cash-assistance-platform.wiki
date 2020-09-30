@@ -1,7 +1,7 @@
 The Cash Assistance Platform was designed to support getting funds **quickly** to **non-technical** fund applicants **in the middle of a crisis**. This is reflected in some of the design choices, particularly in keeping the application form simple. Some of these choices may not be relevant to all cash assistance projects.
 
 * The fund-applicant experience is optimized for mobile and text (SMS) to include the largest group of users, since not all of our target users had email. For more flexibility, consider implementing both text and email communication to applicants.
-* We chose an access code format that balances usability with security. We used 9 lower-case letters, which are relatively easy to enter on mobile, but you may prefer more complex codes. In the form, codes are displayed differently for legibility – in 3-letter chunks in a larger monospace, serif font (# `abc-def-ghi`).
+* We chose an access code format that balances usability with security. We used 9 lower-case letters, which are relatively easy to enter on mobile, but you may prefer more complex codes. In the form, codes are displayed differently for legibility – in 3-letter chunks in a larger monospace, serif font (`abc-def-ghi`).
 * A support number and FAQ link is featured prominently on many pages so that users have a path for help if they make a mistake or get stuck. We recognized that people **will** make errors when filling out forms online (especially on mobile) and assumed best intentions when invalid data is entered.
 
 ## Best practices
