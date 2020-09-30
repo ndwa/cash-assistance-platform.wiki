@@ -43,30 +43,41 @@ Password: password
 ### Compute Setup - Elastic Beanstalk
 
 The easiest way to initially set up elastic beanstalk is to download the elastic
-beanstalk CLI and do it through the command line. Configure the EB CLI using
-this tutorial. The quick version of this is to run
-<eb init -p python-3.7 cap-server> which will create an application in elastic
-beanstalk for you. 1. Create the environment in which this application will run.
-Each application can host multiple environments. `<eb create cap-env>` will
+beanstalk CLI and do it through the command line. 
+
+1.  Configure the EB CLI using this tutorial. The quick version of this is to run
+`eb init -p python-3.7 cap-server` which will create an application in elastic
+beanstalk for you. 
+2. Create the environment in which this application will run.
+Each application can host multiple environments. `eb create cap-env` will
 create an environment called cap-env, which is the actually compute server that
 will run the application. Make sure to choose Python 3.7 on Amazon Linux 2 for
-compatibility. Before actually deploying, you will need to set several variables
-in your environment. `DJANGO_SECRET_KEY = See Local Dev Setup Section on
-generating a key DJANGO_SETTINGS_MODULE = shows where settings file is located
-(ccf.settings) RDS_DB_NAME = name of the database that was created earlier, i.e.
-cap RDS_HOSTNAME = hostname or endpoint of how to reach the database
-RDS_USERNAME = username RDS_PASSWORD = password USPS_USER_ID = UspsUserId
-<OPTIONAL> TWILIO_ACCOUNT_SID <OPTIONAL> TWILIO_AUTH_TOKEN <OPTIONAL>
-TWILIO_SMS_SENDER` To set environment variables in the command line, you can use
+compatibility. 
+3.  Before actually deploying, you will need to set several variables
+in your environment. 
+
+```
+DJANGO_SECRET_KEY = See Local Dev Setup Section on generating a key 
+DJANGO_SETTINGS_MODULE = shows where settings file is located (ccf.settings) 
+RDS_DB_NAME = name of the database that was created earlier, i.e. cap RDS_HOSTNAME = hostname or endpoint of how to reach the database
+RDS_USERNAME = username 
+RDS_PASSWORD = password 
+USPS_USER_ID = UspsUserId
+<OPTIONAL> TWILIO_ACCOUNT_SID 
+<OPTIONAL> TWILIO_AUTH_TOKEN 
+<OPTIONAL>TWILIO_SMS_SENDER
+``` 
+
+To set environment variables in the command line, you can use
 <eb setenv> to set the variables.
 
 Example: `eb setenv RDS_DB_NAME=cap RDS_USERNAME=user RDS_PASSWORD=password`
 
-Type <eb status> to confirm that you are deploying to the right
-application/environment. Pull the latest code here with git clone
-git@github.com:your_github_username/cash-assistance-platform.git Run make
-migrations and migrate to your production database as you created above. (See
-local dev documentation) Run compilemessages and collectstatic Once the code is
-cloned into your directory, you can deploy it into your application with
-<eb deploy> will deploy it to the settings that you configured when setting up
-the environment. <eb open> will open the app.
+Type 1eb status` to confirm that you are deploying to the right
+application/environment.   
+4.  Pull the latest code here with git clone
+git@github.com:your_github_username/cash-assistance-platform.git 
+5. Run make migrations and migrate to your production database as you created above. (See
+local dev documentation) Run compilemessages and collectstatic 
+6.  Once the code is cloned into your directory, you can deploy it into your application with
+`eb deploy` will deploy it to the settings that you configured when setting up the environment. `eb open` will open the app.
