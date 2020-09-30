@@ -37,8 +37,8 @@ For this setup, we will be using
 At this point, you should have the following accessible for the next step:   
 Database Endpoint: example.us-east-2.rds.amazonaws.com      
 Database Name: cap   
-Username: <username>   
-Password: <password>  
+Username: username 
+Password: password 
 
 ### Compute Setup - Elastic Beanstalk
 
