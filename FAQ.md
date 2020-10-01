@@ -1,4 +1,4 @@
-**What resources do I need to run a successful cash campaign using this platform?**
+## What resources do I need to run a successful cash campaign using this platform?
 *   Engineer - Ideal requirements are knowledge with python, django and some
     cloud provider (AWS, GCP, Azure). Depending on experience, we estimate it
     will take 1-2 engineers, 2 weeks to customize and deploy this application.
@@ -11,20 +11,20 @@
 *   Customer Service - dealing with website issues, codes not working, not
     receiving cards
 
-**What types of payments does the platform support?**
+## What types of payments does the platform support?
 
 The platform is designed to work with [USIO](https://usio.com)’s Akimbo Now
 Prepaid Incentive MasterCard Debit Cards. The current system will allow the user
 to download a CSV file, which can be securely transferred to USIO in the
 recognizable format for uploading to their card ordering system.
 
-**I see a lot of references to “CCF” throughout the codebase. What is that?**
+## I see a lot of references to “CCF” throughout the codebase. What is that?
 
 CCF refers to
 [Coronavirus Care Fund](https://domesticworkers.org/coronavirus-care-fund), the
 name of the NDWA fund the platform was initially built to support.
 
-**Why use access codes?**
+## Why use access codes?
 
 Access codes allow for a decentralized and scalable way of distributing money.
 In our program, we work with hundreds of other organizations to help get money
