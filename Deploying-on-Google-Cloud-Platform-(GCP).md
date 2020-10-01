@@ -1,5 +1,5 @@
 ### Requirements:
-* Access to Google Cloud Platform services (appengine flexible, Cloud SQL, and Google Cloud Storage)
+* Access to Google Cloud Platform services (App Engine Flexible, Cloud SQL, and Google Cloud Storage)
 * Domain Name (if you want a custom domain name) and certificate for HTTPS encryption
 
 If this is your first time using GCP, please follow this [Django on appengine tutorial](https://cloud.google.com/python/django/flexible-environment) first to learn about the different components of this setup.  After doing so, you can follow the instructions for specific configuration instructions.
