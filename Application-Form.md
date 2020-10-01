@@ -1,6 +1,6 @@
 ![CCF Application Form](https://user-images.githubusercontent.com/3700324/94735053-f9d01d00-031e-11eb-8957-717cde1ae084.gif)
 
-Fund applicants begin their journey by receiving an access code code and proceeding to an online application. The experience is a mobile-friendly, multi-step form that presents eligibility criteria and collects applicant data, including contact and demographic information (for a comprehensive view of the data collected, see the section on the [`Application` schema](https://github.com/ndwa/cash-assistance-platform/wiki/schemas)).
+Fund applicants begin their journey by receiving an access code and proceeding to an online application. The experience is a mobile-friendly, multi-step form that presents eligibility criteria and collects applicant data, including contact and demographic information (for a comprehensive view of the data collected, see the section on the [`Application` schema](https://github.com/ndwa/cash-assistance-platform/wiki/schemas)).
 
 Features of the application form include:
 * **Localization** - The application is available in both English & Spanish.
