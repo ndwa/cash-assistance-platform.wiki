@@ -2,7 +2,7 @@
 * Access to Google Cloud Platform services (appengine flexible, Cloud SQL, and Google Cloud Storage)
 * Domain Name (if you want a custom domain name) and certificate for HTTPS encryption
 
-If this is your first time using GCP, please follow this [django on appengine tutorial](https://cloud.google.com/python/django/flexible-environment) first to learn about the different components of this setup.  After doing so, you can follow the instructions for specific configuration instructions.
+If this is your first time using GCP, please follow this [Django on appengine tutorial](https://cloud.google.com/python/django/flexible-environment) first to learn about the different components of this setup.  After doing so, you can follow the instructions for specific configuration instructions.
 
 ### Database Setup
 1.  We’ll first setup our database using [Cloud SQL](https://cloud.google.com/sql).  Go to your [Cloud SQL console](https://console.cloud.google.com/sql/instances) (if you already have an account) and click on Create Instance.  
@@ -43,6 +43,6 @@ DATABASES = {
 6.  After running cloud sql proxy, run `./manage.py makemigrations` and `./manage.py migrate` to our remote PostgreSQL database.
 7.  Run `./manage.py collectstatic` to grab all static files into the static directory for upload
 8.  Run `./manage.py compilemessages` to compile the text 
-9.  If you would like to remove the database credentials from settings.py after the migration, you may do so now.  In the future, best practice would be to store them as environment variables to reduce risk of accidentally pushing the file to remote repository.  Go ahead and change back the credentials in settings.py 
+9.  If you would like to remove the database credentials from `settings.py` after the migration, you may do so now.  In the future, best practice would be to store them as environment variables to reduce risk of accidentally pushing the file to remote repository.  Go ahead and change back the credentials in `settings.py` 
 9.  Sync the static files to your google cloud storage bucket `gsutil rsync -R static/ gs://<your-gcs-bucket>/static`
 10. Run `gcloud app deploy`
