@@ -12,17 +12,20 @@
     receiving cards
 
 **What types of payments does the platform support?**
+
 The platform is designed to work with [USIO](https://usio.com)’s Akimbo Now
 Prepaid Incentive MasterCard Debit Cards. The current system will allow the user
 to download a CSV file, which can be securely transferred to USIO in the
 recognizable format for uploading to their card ordering system.
 
 **I see a lot of references to “CCF” throughout the codebase. What is that?**
+
 CCF refers to
 [Coronavirus Care Fund](https://domesticworkers.org/coronavirus-care-fund), the
 name of the NDWA fund the platform was initially built to support.
 
 **Why use access codes?**
+
 Access codes allow for a decentralized and scalable way of distributing money.
 In our program, we work with hundreds of other organizations to help get money
 to those in need and without knowing all the recipients beforehand, we rely and
