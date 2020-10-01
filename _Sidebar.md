@@ -11,4 +11,6 @@
 * [Infrastructure](infrastructure)
 * [Forking & Customizing](forking-&-customizing)
 * [Deployment](deployment)
+    * [Deployment on Amazon Web Services (AWS)](Deployment-into-Amazon-Web-Services-(AWS))
+    * [Deploying on Google Cloud Platform(GCP)](Deploying-on-Google-Cloud-Platform-(GCP))
 * [User Experience](user-experience)
