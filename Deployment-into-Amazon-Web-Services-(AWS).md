@@ -72,7 +72,7 @@ USPS_USER_ID = UspsUserId
 To set environment variables in the command line, you can use
 <eb setenv> to set the variables.
 
-Example: `eb setenv RDS_DB_NAME=cap RDS_USERNAME=user RDS_PASSWORD=password`
+Example: `eb setenv RDS_DB_NAME=cap RDS_USERNAME=user RDS_PASSWORD=password` etc etc
 
 Type `eb status` to confirm that you are deploying to the right
 application/environment.   
