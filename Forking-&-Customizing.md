@@ -45,3 +45,16 @@ Our default voucher code configuration supports 9-character codes consisting of 
 1. **Form UI:** in `app_ccf/templates/vouchercode.html` and in class VoucherCodeForm of `app_ccf/forms.py`, the validation methods control what types of input are allowed on the application form page.
 
 The dollar amount associated with an access code can also be configured. The default base payment amount for a batch of access codes (`VoucherCodeBatch.base_amount`) is pulled from the `'payment_amount'` field in `app_ccf/config.py`. Any additional amount adjustment for a specific access code (`VoucherCode.added_amount`) can be set in assign_voucher_code_amount(), which is called when an application is submitted with a particular code. For our use case, this method was used to add a fixed additional amount to applications with addresses in a specific metropolitan area.
+
+### Text Messages
+As described in the [Text Messaging component](https://github.com/ndwa/cash-assistance-platform/wiki/Text-Messaging) section, we already have set up the default text messages to be sent during specific stages (e.g., upon application submission). All message content is stored in Django message files (`app_ccf/locale/<language_code>/LC_MESSAGES/django.po`). This way of storing the message content can make the translation work easier. In the default setup, there are three messages and their msgids are the following:
+* submission-text
+* payment-confirmed-text
+* rejection-text
+
+To modify the message content, you simply need to edit the corresponding msgstr. You also need to run the following command for your update to take effect:
+```
+python manage.py compilemessages
+```
+
+
