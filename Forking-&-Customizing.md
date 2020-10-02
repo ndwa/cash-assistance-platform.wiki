@@ -37,3 +37,11 @@ Before launching the application, make sure to set the application variables abo
 ## Customizing form logo
 
 The logo images are under the `static` folder in `app_ccf`. The `ndwa_es.png` and `ndwa_en.png` files control the logos shown in the top left corner of the application.
+
+## Access Codes
+Our default voucher code configuration supports 9-character codes consisting of lowercase alphabetic letters (excluding lowercase `'L'`, which can be mistaken for `'I'`). To configure the types of codes used, there are 3 places where code may need to be changed: 
+1. **Code generation:** in `VoucherCodeGenerateView.form_valid()` of `staff/utils.py`, the parameters to generate_voucher_codes() control what kinds of codes are generated.
+1. **Code format validation:** in the VoucherCode model itself in `app_ccf/models.py`, the validator controls what types of codes are valid.
+1. **Form UI:** in `app_ccf/templates/vouchercode.html` and in class VoucherCodeForm of `app_ccf/forms.py`, the validation methods control what types of input are allowed on the application form page.
+
+The dollar amount associated with an access code can also be configured. The default base payment amount for a batch of access codes (`VoucherCodeBatch.base_amount`) is pulled from the `'payment_amount'` field in `app_ccf/config.py`. Any additional amount adjustment for a specific access code (`VoucherCode.added_amount`) can be set in assign_voucher_code_amount(), which is called when an application is submitted with a particular code. For our use case, this method was used to add a fixed additional amount to applications with addresses in a specific metropolitan area.
