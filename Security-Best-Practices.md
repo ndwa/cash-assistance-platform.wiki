@@ -4,4 +4,5 @@
 * think about data retention, do you really need to save all the data you are collecting?
 * Limit direct access to database to those who only need it, 
 * Use HTTPS when connecting to the database
+* when sharing access codes, treat the codes like $$$.  Once you hand over codes to someone, they should be treated with the utmost confidentiality and security.
 
