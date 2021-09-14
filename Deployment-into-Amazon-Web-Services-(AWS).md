@@ -80,6 +80,6 @@ application/environment.
 git@github.com:your_github_username/cash-assistance-platform.git  
 5. Run make migrations and migrate to your production database as you created above. (See
 local dev documentation) Run compilemessages and collectstatic    
-6.  Once the code is cloned into your directory, you can deploy it into your application with
-`eb deploy` will deploy it to the settings that you configured when setting up the environment. `eb open` will open the app.
+6. Once the code is cloned into your directory, you can deploy it into your application with
+`eb deploy` will deploy it to the settings that you configured when setting up the environment. `eb open` will open the app.  
 7.  <TODO> insert instructions on how to setup custom domain and certificates
